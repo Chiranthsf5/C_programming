@@ -1,2 +1,2 @@
-# C_programming <br>  First year programes 
+This repo consist c programming notes and some prcatice programmes
 
