@@ -22,7 +22,7 @@ procedural programming  ---> converting program into much smaller programs calle
       auto : an automatic variable is variable which automatically get derstoyed after the completion of the function or it's scope
  means memory allocated to it will be de-allocated to other var.
 by default all vars inside a function are automatic vars no need to specify the auto keyword
-eg 1.
+ eg 1.
 
 #include<stdio.h>                               
 int main( ){
