@@ -64,3 +64,6 @@ int main()
 
     return 0;
 }
+
+
+"volatile tells the compiler that a variable's value may change unexpectedly, for example through hardware peripherals, interrupts or DMA. It prevents the compiler from eliminating or reusing required accesses, ensuring the program observes the current value."
