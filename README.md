@@ -46,3 +46,21 @@ return 0;
 op :0 ---> the global vars are automatically initialised to 0
 
 ___________________________________________________
+Volatile :
+volatile int flag = 0;
+
+void ISR()
+{
+    flag = 1;
+}
+
+int main()
+{
+    while (flag == 0)
+    {
+    }
+
+    printf("Data received");
+
+    return 0;
+}
